@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=0 python demo_hou_fixed.py experiments/seg_detector/totaltext_resnet18_deform_thre.yaml  --resume outputs/workspace/DB/SegDetectorModel-seg_detector/resnet18/L1BalanceCELoss/model/final  --box_thresh 0.01  --visualize  --image_path /usr/hsc_projects/test_loc/DB_gc_loc/datasets/my_test_datasets                 
